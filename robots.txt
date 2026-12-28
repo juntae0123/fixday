@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://juntae0123.github.io/fixday/sitemap.xml
