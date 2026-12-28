@@ -124,6 +124,7 @@ def snapshot():
 
 def pages():
     yield "/"
+    yield "/demo/"
     data = snapshot().get("items", {})
     for slug, (name, _) in CATALOG.items():
         yield f"/items/{slug}/"
@@ -193,7 +194,15 @@ def home(request, slug=None, maker=None):
     return render(request, "home.html", ctx)
 
 
-urlpatterns = [path("", home), path("items/<slug:slug>/", home),
+def demo_page(request):
+    media = BASE + "/demo/" if STATIC else "https://juntae0123.github.io/fixday/demo/"
+    return render(request, "demo.html", {
+        "prefix": BASE, "media": media,
+        "canonical": absolute(request, "/demo/"), "image": absolute(request, "/og/washer.png"),
+    })
+
+
+urlpatterns = [path("", home), path("demo/", demo_page), path("items/<slug:slug>/", home),
                path("items/<slug:slug>/<slug:maker>/", home),
                path("sitemap.xml", sitemap), path("og/<slug:slug>.png", card)]
 application = get_wsgi_application()

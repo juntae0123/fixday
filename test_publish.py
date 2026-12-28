@@ -18,6 +18,14 @@ class PublishTests(unittest.TestCase):
             self.assertIn("https://localhost"+url, site)
             self.assertIn('property="og:image"', html)
             self.assertIn('name="description"', html)
+            if url == "/demo/":
+                self.assertIn("controls playsinline", html)
+                self.assertIn("fixday.mp4", html)
+                self.assertIn("GenRank.com", html)
+                self.assertIn("계산기 열기", html)
+                continue
+            if url == "/":
+                self.assertIn('href="/demo/"', html)
             self.assertIn('환급 계산 예시', html)
             self.assertIn('class="amount"', html)
             self.assertIn('GenRank.com', html)

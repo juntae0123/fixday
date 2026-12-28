@@ -34,6 +34,12 @@ def main():
     for old in (dest / "items").glob("**/index.html"):
         if "/" + old.parent.relative_to(dest).as_posix() + "/" not in urls:
             old.unlink()
+    movie = app.ROOT / "video" / "고장난날_시연.mp4"
+    published = dest / "demo" / "fixday.mp4"
+    if movie.is_file():
+        shutil.copyfile(movie, published)
+    if not published.is_file():
+        raise SystemExit("video/고장난날_시연.mp4 또는 _site에 gh-pages 체크아웃이 필요합니다.")
     shutil.copyfile(app.ROOT / "calculate.js", dest / "calculate.js")
     for slug in ["home", *app.CATALOG]:
         image = app.ROOT / "og" / (slug + ".png")

@@ -14,4 +14,5 @@ _site/
 *.tmp
 screenshots/
 node_modules/
-
+보고함/
+video/

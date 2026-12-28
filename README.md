@@ -1,6 +1,6 @@
 # 고장 난 날
 
-[계산기 열기](https://juntae0123.github.io/fixday/) · [냉장고](https://juntae0123.github.io/fixday/items/fridge/) · [세탁기](https://juntae0123.github.io/fixday/items/washer/) · [사이트맵](https://juntae0123.github.io/fixday/sitemap.xml)
+[계산기 열기](https://juntae0123.github.io/fixday/) · [시연 영상 보기 (1분 16초)](https://juntae0123.github.io/fixday/demo/) · [냉장고](https://juntae0123.github.io/fixday/items/fridge/) · [세탁기](https://juntae0123.github.io/fixday/items/washer/) · [사이트맵](https://juntae0123.github.io/fixday/sitemap.xml)
 
 서비스센터에서 “부품이 없어 못 고친다”는 말을 들었을 때 제조사에 문의할 금액과 글을 준비하는 가전 수리 계산기다. 제품 라벨의 제조일, 구매 영수증, 보증서를 준비하면 좋다. 예시 넣기를 눌러도 계산 과정을 볼 수 있다.
 
@@ -57,6 +57,8 @@ python refresh.py
 ## 배포
 
 Django로 첫 HTML을 미리 렌더링한다. `python build.py`는 `_site`에 첫 화면, 품목 및 브랜드 페이지, 공유 이미지, 사이트맵과 계산 스크립트를 생성한다. 다른 사이트에 올릴 때는 `SITE_URL`을 실제 HTTPS 주소와 하위 경로로 설정한다. 공유용 PNG는 저장소에 포함했다. 다시 만들려면 Pillow를 설치하고 `CARD_FONT`에 한글 글꼴 경로를 지정한 후 `python cards.py`를 실행한다.
+
+시연 영상은 `gh-pages`의 `demo/fixday.mp4`에 있다. 처음 빌드할 때는 빈 `_site` 경로에 `git worktree add _site gh-pages`로 배포 브랜치를 연결한다. 로컬 `video/고장난날_시연.mp4`가 있으면 빌드할 때 그 파일로 교체한다. 개발 서버에서는 공개된 동영상을 재생한다.
 
 GitHub Pages에는 별도 `gh-pages` 브랜치의 빌드 결과만 배포한다. 소스와 배포 이력 검사는 `python audit.py`로 한다. 사이트에서는 자바스크립트로 계산하고 입력값을 서버에 보내지 않는다. 품목을 바꾸면 해당 품목의 공개 HTML만 다시 읽는다. 최초 HTML의 예시 날짜는 빌드일 기준이고 실제 계산은 한국 시간 오늘 기준이다.
 

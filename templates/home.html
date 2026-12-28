@@ -15,7 +15,8 @@
 <body>
 <header><div class="wrap"><a href="{{ prefix }}/" class="logo"><svg viewBox="0 0 36 36" width="34" height="34" aria-hidden="true"><rect x="2" y="2" width="32" height="32" rx="8" fill="currentColor"/><path d="M10 25 21 14M12 8l4 4-4 4-4-4a7 7 0 0 0 8 9l6 6a3 3 0 0 0 5-5l-6-6a7 7 0 0 0-9-8" fill="#fff"/></svg>고장 난 날</a><a class="quiet" href="https://www.kca.go.kr/odr/pg/ma/cnsutInfo1.do" target="_blank" rel="noopener">1372 소비자상담 ↗</a></div></header>
 <main class="wrap">
-<div class="intro"><div class="kicker">가전 수리 상담소</div>
+<div class="intro"><div class="row"><div class="kicker">가전 수리 상담소</div>
+<a class="demo-link" href="{{ prefix }}/demo/"><svg aria-hidden="true" viewBox="0 0 16 16" width="16" height="16"><path d="M3 1 15 8 3 15Z" fill="currentColor"/></svg>시연 영상 <span>1:16</span></a></div>
 {% if slug %}
 <h1>{{ label }} 부품보유기간 <span>{{ rule.부품년 }}년</span></h1>
 <p class="period">제조일부터 {{ rule.부품년 }}년 · 완제품 품질보증은 받은 날부터 {{ rule.보증년 }}년</p>
