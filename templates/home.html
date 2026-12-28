@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="ko"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{ title }}</title>
+<meta name="description" content="{{ description }}">
+<link rel="canonical" href="{{ canonical }}">
+<meta property="og:type" content="website">
+<meta property="og:title" content="{{ title }}">
+<meta property="og:description" content="{{ description }}">
+<meta property="og:url" content="{{ canonical }}">
+<meta property="og:image" content="{{ image }}">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<style>{% include "style.css" %}</style></head>
+<body>
+<header><div class="wrap"><a href="{{ prefix }}/" class="logo"><svg viewBox="0 0 36 36" width="34" height="34" aria-hidden="true"><rect x="2" y="2" width="32" height="32" rx="8" fill="currentColor"/><path d="M10 25 21 14M12 8l4 4-4 4-4-4a7 7 0 0 0 8 9l6 6a3 3 0 0 0 5-5l-6-6a7 7 0 0 0-9-8" fill="#fff"/></svg>고장 난 날</a><a class="quiet" href="https://www.kca.go.kr/odr/pg/ma/cnsutInfo1.do" target="_blank" rel="noopener">1372 소비자상담 ↗</a></div></header>
+<main class="wrap">
+<div class="intro"><div class="kicker">가전 수리 상담소</div>
+{% if slug %}
+<h1>{{ label }} 부품보유기간 <span>{{ rule.부품년 }}년</span></h1>
+<p class="period">제조일부터 {{ rule.부품년 }}년 · 완제품 품질보증은 받은 날부터 {{ rule.보증년 }}년</p>
+<p>보증서에 더 긴 기간이 있으면 그 기간을 적용해요. 아래 계산은 가정용 신품 기준 예시예요.</p>
+{% if maker %}<p class="brandnote">추천 목록에 {{ maker.name }} 제품이 나온 답변 {{ maker.counts.전체 }}개 중 {{ maker.counts.관련 }}개가 수리 관련 정보를 언급했어요. 이 수치는 답변 전체를 대상으로 하며 해당 브랜드의 보증 조건을 뜻하지 않아요.</p>
+<details><summary>해당 브랜드가 나온 질문 {{ maker.questions|length }}개</summary>{% for q in maker.questions %}<a class="source" href="{{ q.url }}">{{ q.text }} ↗</a>{% endfor %}</details>{% endif %}
+{% else %}
+<h1>부품이 없어 못 고친대요<span>.</span></h1>
+{% if total %}<p class="lead">가전을 추천한 AI 답변 <b>{{ total.전체 }}개</b> 중 부품보유기간을 알려 준 답은 <b>{{ total.보유기간 }}개</b></p>{% endif %}
+{% endif %}
+{% if total %}<p class="meta">측정 주 {{ week }} 시작 · 한국어 질문 {{ question_count }}개 · 출처: <a href="https://www.genrank.com/ko-kr" target="_blank" rel="noopener">GenRank.com ↗</a></p>
+{% else %}<p>AI 답변을 불러오지 못했어요. 환급 계산은 이용할 수 있어요.</p>{% endif %}
+<nav aria-label="품목별 계산 예시">{% for name,key in slugs.items %}<a {% if slug and name == page_item %}aria-current="page"{% endif %} href="{{ prefix }}/items/{{ key }}/">{{ name }}</a>{% endfor %}</nav></div>
+<div class="layout">
+<section id="input"><div class="row"><h2>제품 정보</h2><button type="button" class="link" id="sample">예시 넣기</button></div>
+<form method="post" action="{{ prefix }}/#result" autocomplete="off" id="calc">{% if not static_site %}{% csrf_token %}{% else %}<noscript>내 제품을 계산하려면 자바스크립트를 켜 주세요.</noscript>{% endif %}
+<div class="pair">
+<label>품목<select name="item">{% for name in items %}<option {% if name == form.item %}selected{% endif %}>{{ name }}</option>{% endfor %}</select></label>
+<label>브랜드 <small>선택</small><input name="brand" maxlength="35" placeholder="예) LG전자" value="{{ form.brand }}"></label></div>
+<div class="pair">
+<label>산 날<input name="bought" type="date" required max="{{ today }}" value="{{ form.bought }}"></label>
+<label>산 값<span class="money"><input name="price" inputmode="numeric" maxlength="15" required placeholder="840,000" value="{{ form.price }}"><b>원</b></span></label></div>
+<label>제조일 <small>라벨에 적힌 만큼만</small><input name="made" placeholder="2022 / 2022-11 / 2022-11-05" value="{{ form.made }}" maxlength="10"></label>
+<p class="help">제조일은 제품 뒷면이나 문 안쪽에 있어요. 모르면 비워 두세요.</p>
+<fieldset><legend>서비스센터에서 뭐라고 했나요?</legend>
+{% for key, label in options.items %}<label class="choice"><input type="radio" name="status" value="{{ key }}" required {% if form.status == key %}checked{% endif %}>{{ label }}</label>{% endfor %}</fieldset>
+<details {% if form.delivered or form.parts or form.warranty or form.fault %}open{% endif %}><summary>받은 날이 다르거나 별도 보증이 있나요?</summary>
+<label>실제로 받은 날<input type="date" name="delivered" max="{{ today }}" value="{{ form.delivered }}"></label>
+<div class="pair"><label>완제품 보증 연수<input type="number" name="warranty" min="0" max="99" placeholder="년" value="{{ form.warranty }}"></label>
+<label>부품보유 연수<input type="number" name="parts" min="0" max="99" placeholder="년" value="{{ form.parts }}"></label></div>
+<p class="help">보증서에 더 길게 적힌 기간만 적용해요. 핵심부품 보증은 별도예요.</p></details>
+<label class="check"><input type="checkbox" name="fault" {% if form.fault %}checked{% endif %}>사용 중 실수로 고장 났거나 원인을 모르겠어요</label>
+<button class="primary" {% if static_site %}disabled{% endif %}>예상 환급액 확인하기 <span>→</span></button>
+<p class="fine">가정용 새 제품 기준 · 입력 정보는 저장하지 않아요.</p>
+</form></section>
+<div id="result" tabindex="-1">
+{% if error %}<section role="alert"><h2>입력을 확인해 주세요</h2><p>{{ error }}</p><a href="#input">돌아가기 ↑</a></section>
+{% else %}
+<article class="receipt">
+<div class="row"><strong>{% if demo %}환급 계산 예시{% else %}내 수리 접수증{% endif %}</strong><time>{{ today }}</time></div>
+<div class="dash"></div>
+<div class="row"><h2>{{ brand }} {{ item }}</h2><span class="stamp">{% if demo %}예시{% else %}참고용{% endif %}</span></div>
+{% if r.amount_display %}
+<div class="muted">제조사에 요청해 볼 금액</div>
+<div class="amount">{{ r.amount_display }}<em>원</em></div>
+{% if r.reason == "월할 환급" %}<p class="formula">{{ r.price }}원 × {{ r.remaining }}/{{ r.life }} + 구입가의 {{ rules.가산율퍼센트 }}%</p>
+<p class="help">받은 날부터 {{ r.months }}개월 사용 · 내용연수 {{ r.life }}개월</p>
+{% else %}<p>완제품 보증기간 안이라 교환 또는 구입가 환급을 요청할 수 있어요.</p>{% endif %}
+{% else %}<h3>{{ r.reason }}</h3><p>{{ r.advice }}</p>{% endif %}
+<div class="dash"></div>
+<dl>
+<div><dt>구입일</dt><dd>{{ values.bought }}</dd></div>
+<div><dt>완제품 보증 {{ r.warranty_years }}년</dt><dd>{{ r.warranty_end|date:"Y.m.d" }}까지</dd></div>
+<div><dt>부품보유 {{ r.parts_years }}년</dt><dd>{% if r.parts_end %}{{ r.parts_end|date:"Y.m.d" }}까지{% else %}제조일 필요{% endif %}</dd></div>
+{% if r.parts_end %}<div class="highlight"><dt>부품보유 예상 기한</dt><dd>{% if r.days < 0 %}기한 지남{% elif r.days == 0 %}오늘까지{% else %}{{ r.days }}일 남음{% endif %}</dd></div>{% endif %}
+</dl>
+{% if r.core %}<p class="help">핵심부품 {{ r.core }}{% if r.core_end %} 무상수리 기준은 {{ r.core_end|date:"Y.m.d" }}까지예요.{% endif %}</p>{% endif %}
+<p class="help">정상 사용 중 하자에 대한 합의·권고 기준이에요. 지급이 보장되지는 않아요. 제조사 보증서에 더 긴 기간이 있는지 확인하세요.</p>
+<details><summary>근거와 계산 방법 보기</summary>
+<p>공정위 고시 제2025-14호 별표 Ⅱ 5. ① 5) 기준이에요. 부품 미보유로 수리가 불가능한 경우에 적용해요. 보증이 끝나면 정액 감가상각 잔액에 구입가의 10%를 더해요.</p>
+<p>오늘 수리를 접수한다고 보고, 채운 개월로 계산해 마지막에 원 미만을 버렸어요. 받은 날이 없으면 구입일을 사용해요. 제조 연도나 월만 적혀 있으면 그 말일을 써요. 기한은 달력 기준 추정일이에요.</p>
+{% for title,url in sources %}<a class="source" href="{{ url }}" target="_blank" rel="noopener">{{ title }} ↗</a>{% endfor %}</details>
+{% if r.can_save and not demo %}<form method="post">{% csrf_token %}{% for key,val in values.items %}{% if key != 'csrfmiddlewaretoken' and key != 'save' %}<input type="hidden" name="{{ key }}" value="{{ val }}">{% endif %}{% endfor %}<button name="save" value="1" class="secondary">기한을 달력에 저장하기 ↓</button></form>{% endif %}
+</article>
+{% if not demo %}<section class="letter"><h2>제조사에 보낼 글</h2><p id="letter">{{ r.letter }}</p><button type="button" class="secondary" data-copy="letter">문의 글 복사하기</button>
+<p class="help">해결이 어렵다면 구입 증빙과 수리 접수 내역을 준비하고 <a href="tel:1372">1372</a>로 전화하세요. 통화료는 발신자 부담이에요.</p></section>{% endif %}
+{% endif %}</div></div>
+{% if not error %}
+<section class="research" data-item="{{ item }}">
+<div class="kicker">다시 살 때 · {{ item }}</div>
+<h2>AI 추천에 수리 얘기도 있었을까요?</h2>
+{% if ai.counts.전체 %}
+<p>관련 질문 {{ ai.examples|length }}개에 대한 답변 <b>{{ ai.counts.전체 }}개 중 {{ ai.counts.관련 }}개</b>가 수리·AS·부품·보증을 언급했어요. 부품보유기간을 언급한 답은 <b>{{ ai.counts.보유기간 }}개</b>였어요.</p>
+{% if ai.brands %}<nav aria-label="브랜드별 답변">{% for key,b in ai.brands.items %}<a href="{{ prefix }}/items/{{ item_slug }}/{{ key }}/">{{ b.name }} {{ item }}</a>{% endfor %}</nav>{% endif %}
+{% for x in ai.examples %}<details {% if forloop.first %}open{% endif %}><summary>{{ x.question }} <small>언급 {{ x.counts.관련 }}/{{ x.counts.전체 }}</small></summary>
+{% if x.products %}<p>추천에 나온 제품·브랜드 예시<br><strong>{{ x.products|join:" · " }}</strong></p>{% endif %}
+<blockquote>“{{ x.quote }}”<cite>{{ x.model }} 답변 일부 · {% if x.terms %}{{ x.terms|join:", " }}{% else %}관련 언급 없음{% endif %}</cite></blockquote>
+<a class="source" href="{{ x.url }}" target="_blank" rel="noopener">GenRank.com에서 질문과 답변 원문 보기 ↗</a></details>{% endfor %}
+<p class="help">출처: <a href="https://www.genrank.com/ko-kr">GenRank.com</a> · {{ week }} 시작 주, 한국어. 질문과 AI별 유효 답변을 한 번씩 셌어요. 단순 세척·설치용 부품은 제외했어요. 브랜드의 실제 수리 품질을 평가한 결과는 아니에요.</p>
+{% elif missing %}<p>AI 답변 요약을 불러오지 못했어요. 위 계산은 그대로 이용할 수 있어요.</p>
+{% else %}<p>{{ item }} 관련 질문이 없어 전체 가전 집계를 보여 드려요.</p><p>전체 답변 <b>{{ total.전체 }}개 중 {{ total.관련 }}개</b>가 수리 관련 정보를, <b>{{ total.보유기간 }}개</b>가 부품보유기간을 언급했어요.</p><p class="help">출처: <a href="https://www.genrank.com/ko-kr">GenRank.com</a> · {{ week }} 시작 주 · 한국어</p>{% endif %}
+<h3>판매처에 물어보세요</h3><p id="question">{{ question }}</p><button class="secondary" data-copy="question">질문 복사하기</button>
+</section>{% endif %}
+<footer>고장 난 날 · 기준 확인 {{ rules.확인일 }} <a href="{{ prefix }}/">처음부터 다시 하기 ↑</a></footer>
+</main>
+<script>
+const f = document.querySelector('#calc');
+document.querySelector('#sample').onclick=()=>{
+ f.reset();
+ {% for key,value in example.items %}f.elements['{{ key }}'].value='{{ value|escapejs }}';{% endfor %}
+ for(const name of ['warranty','parts','delivered']) f.elements[name].value='';
+ f.elements.fault.checked=false; f.elements.bought.focus();
+};
+document.addEventListener('click',async event=>{
+ const btn=event.target.closest('[data-copy]'); if(!btn)return;
+ const el=document.getElementById(btn.dataset.copy), before=btn.innerText;
+ try {await navigator.clipboard.writeText(el.innerText);btn.innerText='복사했어요';}
+ catch {window.getSelection().selectAllChildren(el);btn.innerText='선택된 문장을 복사해 주세요';}
+ setTimeout(()=>btn.innerText=before,2400);
+});
+{% if not demo %}document.querySelector('#result').scrollIntoView({block:'start'});{% endif %}
+</script>
+{% if static_site %}
+{{ rules|json_script:"criteria" }}
+{{ slugs|json_script:"paths" }}
+<script src="{{ prefix }}/calculate.js"></script>
+{% endif %}</body></html>

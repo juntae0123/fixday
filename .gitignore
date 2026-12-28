@@ -1,0 +1,17 @@
+.env
+.env.*
+
+__pycache__/
+*.py[cod]
+.venv/
+.cache/
+*.sqlite3
+*.log
+AGENTS.md
+기획.md
+.vercel/
+_site/
+*.tmp
+screenshots/
+node_modules/
+

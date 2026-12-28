@@ -1,0 +1,1333 @@
+{
+  "week": "2026-12-27",
+  "source": "GenRank.com",
+  "url": "https://www.genrank.com/ko-kr",
+  "total": {
+    "전체": 288,
+    "언급": 83,
+    "비율": 28.8,
+    "관련": 79,
+    "관련률": 27.4,
+    "수리": 7,
+    "AS": 66,
+    "부품": 11,
+    "보증": 20,
+    "보유기간": 0
+  },
+  "questions": 48,
+  "items": {
+    "냉장고": {
+      "counts": {
+        "전체": 12,
+        "언급": 3,
+        "비율": 25.0,
+        "관련": 3,
+        "관련률": 25.0,
+        "수리": 0,
+        "AS": 3,
+        "부품": 0,
+        "보증": 1,
+        "보유기간": 0
+      },
+      "examples": [
+        {
+          "question": "1인 가구용 소형 냉장고 추천해 줘",
+          "url": "https://www.genrank.com/ko-kr/q/home-appliances-major-best-refrigerator",
+          "model": "Gemini 3.5 Flash-Lite",
+          "products": [
+            "LG 189L / 241L",
+            "LG B124W14",
+            "LG B182W13"
+          ],
+          "quote": "상냉동·하냉장 구조의 2도어이며 대기업 브랜드라 A/S가 편리함.",
+          "terms": [
+            "AS"
+          ],
+          "counts": {
+            "전체": 6,
+            "언급": 2,
+            "비율": 33.3,
+            "관련": 2,
+            "관련률": 33.3,
+            "수리": 0,
+            "AS": 2,
+            "부품": 0,
+            "보증": 0,
+            "보유기간": 0
+          }
+        },
+        {
+          "question": "스탠드형 김치냉장고 추천해 줘",
+          "url": "https://www.genrank.com/ko-kr/q/home-appliances-major-best-kimchi-refrigerator",
+          "model": "Naver AI Briefing",
+          "products": [
+            "삼성 비스포크 AI 김치플러스 4도어 490L",
+            "LG전자 디오스 오브제컬렉션 김치톡톡",
+            "LG 디오스 오브제컬렉션 김치톡톡 Z330MEEF11"
+          ],
+          "quote": "국내 생산 제품의 경우, 제조사에서 제공하는 무상 보증 서비스 기간을 확인하는 것이 좋습니다.",
+          "terms": [
+            "AS",
+            "보증"
+          ],
+          "counts": {
+            "전체": 6,
+            "언급": 1,
+            "비율": 16.7,
+            "관련": 1,
+            "관련률": 16.7,
+            "수리": 0,
+            "AS": 1,
+            "부품": 0,
+            "보증": 1,
+            "보유기간": 0
+          }
+        }
+      ],
+      "brands": {
+        "lg": {
+          "name": "LG전자",
+          "counts": {
+            "전체": 11,
+            "언급": 3,
+            "비율": 27.3,
+            "관련": 3,
+            "관련률": 27.3,
+            "수리": 0,
+            "AS": 3,
+            "부품": 0,
+            "보증": 1,
+            "보유기간": 0
+          },
+          "questions": [
+            {
+              "text": "1인 가구용 소형 냉장고 추천해 줘",
+              "url": "https://www.genrank.com/ko-kr/q/home-appliances-major-best-refrigerator"
+            },
+            {
+              "text": "스탠드형 김치냉장고 추천해 줘",
+              "url": "https://www.genrank.com/ko-kr/q/home-appliances-major-best-kimchi-refrigerator"
+            }
+          ]
+        },
+        "samsung": {
+          "name": "삼성전자",
+          "counts": {
+            "전체": 9,
+            "언급": 3,
+            "비율": 33.3,
+            "관련": 3,
+            "관련률": 33.3,
+            "수리": 0,
+            "AS": 3,
+            "부품": 0,
+            "보증": 1,
+            "보유기간": 0
+          },
+          "questions": [
+            {
+              "text": "1인 가구용 소형 냉장고 추천해 줘",
+              "url": "https://www.genrank.com/ko-kr/q/home-appliances-major-best-refrigerator"
+            },
+            {
+              "text": "스탠드형 김치냉장고 추천해 줘",
+              "url": "https://www.genrank.com/ko-kr/q/home-appliances-major-best-kimchi-refrigerator"
+            }
+          ]
+        }
+      }
+    },
+    "세탁기": {
+      "counts": {
+        "전체": 6,
+        "언급": 1,
+        "비율": 16.7,
+        "관련": 1,
+        "관련률": 16.7,
+        "수리": 0,
+        "AS": 1,
+        "부품": 0,
+        "보증": 0,
+        "보유기간": 0
+      },
+      "examples": [
+        {
+          "question": "세탁기 건조기 일체형 괜찮은 제품 추천해 줘",
+          "url": "https://www.genrank.com/ko-kr/q/home-appliances-major-best-washing-machine",
+          "model": "Claude Haiku 5.5",
+          "products": [
+            "LG 트롬 오브제컬렉션 워시콤보",
+            "삼성 AI 세탁기 + 건조기 세트 (Bespoke AI 콤보)",
+            "LG 트롬 AI 워시콤보 25/21kg"
+          ],
+          "quote": "한 대가 멈추면 세탁과 건조를 모두 쓸 수 없으니 A/S 조건도 확인하세요.",
+          "terms": [
+            "AS"
+          ],
+          "counts": {
+            "전체": 6,
+            "언급": 1,
+            "비율": 16.7,
+            "관련": 1,
+            "관련률": 16.7,
+            "수리": 0,
+            "AS": 1,
+            "부품": 0,
+            "보증": 0,
+            "보유기간": 0
+          }
+        }
+      ],
+      "brands": {
+        "lg": {
+          "name": "LG전자",
+          "counts": {
+            "전체": 6,
+            "언급": 1,
+            "비율": 16.7,
+            "관련": 1,
+            "관련률": 16.7,
+            "수리": 0,
+            "AS": 1,
+            "부품": 0,
+            "보증": 0,
+            "보유기간": 0
+          },
+          "questions": [
+            {
+              "text": "세탁기 건조기 일체형 괜찮은 제품 추천해 줘",
+              "url": "https://www.genrank.com/ko-kr/q/home-appliances-major-best-washing-machine"
+            }
+          ]
+        },
+        "samsung": {
+          "name": "삼성전자",
+          "counts": {
+            "전체": 5,
+            "언급": 1,
+            "비율": 20.0,
+            "관련": 1,
+            "관련률": 20.0,
+            "수리": 0,
+            "AS": 1,
+            "부품": 0,
+            "보증": 0,
+            "보유기간": 0
+          },
+          "questions": [
+            {
+              "text": "세탁기 건조기 일체형 괜찮은 제품 추천해 줘",
+              "url": "https://www.genrank.com/ko-kr/q/home-appliances-major-best-washing-machine"
+            }
+          ]
+        }
+      }
+    },
+    "전기청소기": {
+      "counts": {
+        "전체": 48,
+        "언급": 20,
+        "비율": 41.7,
+        "관련": 19,
+        "관련률": 39.6,
+        "수리": 2,
+        "AS": 18,
+        "부품": 1,
+        "보증": 1,
+        "보유기간": 0
+      },
+      "examples": [
+        {
+          "question": "흡입력 좋은 무선청소기 추천해 줘",
+          "url": "https://www.genrank.com/ko-kr/q/home-vacuums-best-cordless-stick",
+          "model": "Claude Haiku 5.5",
+          "products": [
+            "삼성 Bespoke Jet AI",
+            "삼성 비스포크 AI 제트 시리즈",
+            "삼성 BESPOKE AI 제트 Lite"
+          ],
+          "quote": "국내 AS망이 잘 갖춰져 있다는 평가도 있습니다.",
+          "terms": [
+            "AS"
+          ],
+          "counts": {
+            "전체": 6,
+            "언급": 2,
+            "비율": 33.3,
+            "관련": 2,
+            "관련률": 33.3,
+            "수리": 0,
+            "AS": 2,
+            "부품": 0,
+            "보증": 0,
+            "보유기간": 0
+          }
+        },
+        {
+          "question": "물걸레까지 되는 올인원 로봇청소기 추천해 줘",
+          "url": "https://www.genrank.com/ko-kr/q/home-vacuums-best-robot-vacuum",
+          "model": "Google AI Overviews",
+          "products": [
+            "프리티케어 L1 Pro",
+            "로보락 S10 MaxV Ultra",
+            "MOVA P70 Pro Ultra"
+          ],
+          "quote": "AS·직구 여부: 동일 가격대라도 정식 유통·AS 정책에 따라 유지비와 수리 부담이 달라질 수 있습니다.",
+          "terms": [
+            "수리",
+            "AS"
+          ],
+          "counts": {
+            "전체": 6,
+            "언급": 3,
+            "비율": 50.0,
+            "관련": 3,
+            "관련률": 50.0,
+            "수리": 1,
+            "AS": 3,
+            "부품": 0,
+            "보증": 0,
+            "보유기간": 0
+          }
+        },
+        {
+          "question": "가성비 좋은 청소기는?",
+          "url": "https://www.genrank.com/ko-kr/q/budget-friendly-vacuum-cleaners-ko",
+          "model": "Claude Haiku 5.5",
+          "products": [
+            "디베아 ALLNEW 시리즈",
+            "디베아 (Dibea) 시리즈",
+            "샤오미 G20 Lite"
+          ],
+          "quote": "LG 코드제로 A5는 30만 원대 중후반 가격으로 LG의 빌드 퀄리티와 전국 A/S를 누릴 수 있다는 점이 강점입니다.",
+          "terms": [
+            "AS"
+          ],
+          "counts": {
+            "전체": 6,
+            "언급": 3,
+            "비율": 50.0,
+            "관련": 3,
+            "관련률": 50.0,
+            "수리": 0,
+            "AS": 3,
+            "부품": 0,
+            "보증": 0,
+            "보유기간": 0
+          }
+        },
+        {
+          "question": "물걸레 청소기 괜찮은 거 추천해 줘",
+          "url": "https://www.genrank.com/ko-kr/q/home-vacuums-best-wet-dry-mop",
+          "model": "Naver AI Briefing",
+          "products": [
+            "이노웰 HC-2000R",
+            "로보락 F25 RT Gen 2",
+            "드리미 H12 Pro FlexReach"
+          ],
+          "quote": "로봇청소기 선택 시에는 문턱 높이와 국내 AS 중요도를 고려하여 제품을 선택하는 것이 좋습니다.",
+          "terms": [
+            "AS"
+          ],
+          "counts": {
+            "전체": 6,
+            "언급": 1,
+            "비율": 16.7,
+            "관련": 1,
+            "관련률": 16.7,
+            "수리": 0,
+            "AS": 1,
+            "부품": 0,
+            "보증": 0,
+            "보유기간": 0
+          }
+        },
+        {
+          "question": "청소기 어디 브랜드가 제일 좋아?",
+          "url": "https://www.genrank.com/ko-kr/q/home-vacuums-best-general",
+          "model": "Claude Haiku 5.5",
+          "products": [
+            "삼성",
+            "LG전자",
+            "로보락"
+          ],
+          "quote": "A/S 측면에서는 LG와 삼성은 서비스센터 접근성이 좋은 편이고, 다이슨은 공식 서비스센터가 적고 수리비가 높은 편이라는 평가가 있습니다.",
+          "terms": [
+            "수리",
+            "AS"
+          ],
+          "counts": {
+            "전체": 6,
+            "언급": 4,
+            "비율": 66.7,
+            "관련": 4,
+            "관련률": 66.7,
+            "수리": 1,
+            "AS": 4,
+            "부품": 0,
+            "보증": 0,
+            "보유기간": 0
+          }
+        },
+        {
+          "question": "침구 청소기 추천해 줘",
+          "url": "https://www.genrank.com/ko-kr/q/home-vacuums-best-bed-cleaning",
+          "model": "Google AI Overviews",
+          "products": [
+            "레이캅 RS PRO2",
+            "파나소닉 MC-DC10W",
+            "파나소닉 MC-DC25W"
+          ],
+          "quote": "국내 기준(원화·KC 인증·A/S 환경)으로 용도별 대표 모델을 정리했습니다.",
+          "terms": [
+            "AS"
+          ],
+          "counts": {
+            "전체": 6,
+            "언급": 3,
+            "비율": 50.0,
+            "관련": 2,
+            "관련률": 33.3,
+            "수리": 0,
+            "AS": 2,
+            "부품": 1,
+            "보증": 0,
+            "보유기간": 0
+          }
+        },
+        {
+          "question": "가벼운 무선청소기 추천해 줘",
+          "url": "https://www.genrank.com/ko-kr/q/home-vacuums-best-cordless-stick-2",
+          "model": "Gemini 3.5 Flash-Lite",
+          "products": [
+            "신일 핸디",
+            "쿠쿠 파워클론 슬림 무선청소기",
+            "쿠쿠 파워클론 제트 슬림"
+          ],
+          "quote": "사후 서비스(AS)가 편리하고 기본적인 흡입력과 미세먼지 차단 필터 성능이 탄탄합니다.",
+          "terms": [
+            "AS"
+          ],
+          "counts": {
+            "전체": 6,
+            "언급": 2,
+            "비율": 33.3,
+            "관련": 2,
+            "관련률": 33.3,
+            "수리": 0,
+            "AS": 2,
+            "부품": 0,
+            "보증": 0,
+            "보유기간": 0
+          }
+        },
+        {
+          "question": "가성비 좋은 핸디 청소기 추천해 줘",
+          "url": "https://www.genrank.com/ko-kr/q/home-vacuums-transactional-cordless-stick",
+          "model": "Gemini 3.5 Flash-Lite",
+          "products": [
+            "디에스가추몰 충전식 무선 멀티 핸디 청소기",
+            "라이프썸 핸디형 무선 충전 청소기 (2세대 등)",
+            "신일 SVC-YZ960BW"
+          ],
+          "quote": "공기청정기로 유명한 위닉스 제품으로 믿을 수 있는 브랜드 A/S가 강점입니다.",
+          "terms": [
+            "AS"
+          ],
+          "counts": {
+            "전체": 6,
+            "언급": 2,
+            "비율": 33.3,
+            "관련": 2,
+            "관련률": 33.3,
+            "수리": 0,
+            "AS": 1,
+            "부품": 0,
+            "보증": 1,
+            "보유기간": 0
+          }
+        }
+      ],
+      "brands": {
+        "lg": {
+          "name": "LG전자",
+          "counts": {
+            "전체": 18,
+            "언급": 12,
+            "비율": 66.7,
+            "관련": 12,
+            "관련률": 66.7,
+            "수리": 2,
+            "AS": 12,
+            "부품": 0,
+            "보증": 0,
+            "보유기간": 0
+          },
+          "questions": [
+            {
+              "text": "흡입력 좋은 무선청소기 추천해 줘",
+              "url": "https://www.genrank.com/ko-kr/q/home-vacuums-best-cordless-stick"
+            },
+            {
+              "text": "물걸레까지 되는 올인원 로봇청소기 추천해 줘",
+              "url": "https://www.genrank.com/ko-kr/q/home-vacuums-best-robot-vacuum"
+            },
+            {
+              "text": "가성비 좋은 청소기는?",
+              "url": "https://www.genrank.com/ko-kr/q/budget-friendly-vacuum-cleaners-ko"
+            },
+            {
+              "text": "물걸레 청소기 괜찮은 거 추천해 줘",
+              "url": "https://www.genrank.com/ko-kr/q/home-vacuums-best-wet-dry-mop"
+            },
+            {
+              "text": "청소기 어디 브랜드가 제일 좋아?",
+              "url": "https://www.genrank.com/ko-kr/q/home-vacuums-best-general"
+            },
+            {
+              "text": "가벼운 무선청소기 추천해 줘",
+              "url": "https://www.genrank.com/ko-kr/q/home-vacuums-best-cordless-stick-2"
+            }
+          ]
+        },
+        "samsung": {
+          "name": "삼성전자",
+          "counts": {
+            "전체": 19,
+            "언급": 10,
+            "비율": 52.6,
+            "관련": 10,
+            "관련률": 52.6,
+            "수리": 1,
+            "AS": 10,
+            "부품": 0,
+            "보증": 0,
+            "보유기간": 0
+          },
+          "questions": [
+            {
+              "text": "흡입력 좋은 무선청소기 추천해 줘",
+              "url": "https://www.genrank.com/ko-kr/q/home-vacuums-best-cordless-stick"
+            },
+            {
+              "text": "물걸레까지 되는 올인원 로봇청소기 추천해 줘",
+              "url": "https://www.genrank.com/ko-kr/q/home-vacuums-best-robot-vacuum"
+            },
+            {
+              "text": "가성비 좋은 청소기는?",
+              "url": "https://www.genrank.com/ko-kr/q/budget-friendly-vacuum-cleaners-ko"
+            },
+            {
+              "text": "물걸레 청소기 괜찮은 거 추천해 줘",
+              "url": "https://www.genrank.com/ko-kr/q/home-vacuums-best-wet-dry-mop"
+            },
+            {
+              "text": "청소기 어디 브랜드가 제일 좋아?",
+              "url": "https://www.genrank.com/ko-kr/q/home-vacuums-best-general"
+            },
+            {
+              "text": "침구 청소기 추천해 줘",
+              "url": "https://www.genrank.com/ko-kr/q/home-vacuums-best-bed-cleaning"
+            },
+            {
+              "text": "가벼운 무선청소기 추천해 줘",
+              "url": "https://www.genrank.com/ko-kr/q/home-vacuums-best-cordless-stick-2"
+            }
+          ]
+        },
+        "roborock": {
+          "name": "로보락",
+          "counts": {
+            "전체": 14,
+            "언급": 7,
+            "비율": 50.0,
+            "관련": 7,
+            "관련률": 50.0,
+            "수리": 1,
+            "AS": 7,
+            "부품": 0,
+            "보증": 0,
+            "보유기간": 0
+          },
+          "questions": [
+            {
+              "text": "흡입력 좋은 무선청소기 추천해 줘",
+              "url": "https://www.genrank.com/ko-kr/q/home-vacuums-best-cordless-stick"
+            },
+            {
+              "text": "물걸레까지 되는 올인원 로봇청소기 추천해 줘",
+              "url": "https://www.genrank.com/ko-kr/q/home-vacuums-best-robot-vacuum"
+            },
+            {
+              "text": "물걸레 청소기 괜찮은 거 추천해 줘",
+              "url": "https://www.genrank.com/ko-kr/q/home-vacuums-best-wet-dry-mop"
+            },
+            {
+              "text": "청소기 어디 브랜드가 제일 좋아?",
+              "url": "https://www.genrank.com/ko-kr/q/home-vacuums-best-general"
+            }
+          ]
+        },
+        "dyson": {
+          "name": "다이슨",
+          "counts": {
+            "전체": 7,
+            "언급": 3,
+            "비율": 42.9,
+            "관련": 3,
+            "관련률": 42.9,
+            "수리": 0,
+            "AS": 3,
+            "부품": 0,
+            "보증": 0,
+            "보유기간": 0
+          },
+          "questions": [
+            {
+              "text": "흡입력 좋은 무선청소기 추천해 줘",
+              "url": "https://www.genrank.com/ko-kr/q/home-vacuums-best-cordless-stick"
+            },
+            {
+              "text": "가벼운 무선청소기 추천해 줘",
+              "url": "https://www.genrank.com/ko-kr/q/home-vacuums-best-cordless-stick-2"
+            }
+          ]
+        }
+      }
+    },
+    "정수기": {
+      "counts": {
+        "전체": 36,
+        "언급": 5,
+        "비율": 13.9,
+        "관련": 5,
+        "관련률": 13.9,
+        "수리": 1,
+        "AS": 4,
+        "부품": 0,
+        "보증": 1,
+        "보유기간": 0
+      },
+      "examples": [
+        {
+          "question": "얼음정수기 추천해 줘",
+          "url": "https://www.genrank.com/ko-kr/q/home-water-purifiers-best-general-2",
+          "model": "Naver AI Tab",
+          "products": [
+            "코웨이 아이콘 얼음정수기 스탠다드",
+            "코웨이 아이콘 미니 (CHPI-7430N)",
+            "SK매직 원코크 플러스 얼음물 정수기"
+          ],
+          "quote": "5년 무상 수리·정기점검·필터 교체",
+          "terms": [
+            "수리",
+            "AS"
+          ],
+          "counts": {
+            "전체": 6,
+            "언급": 1,
+            "비율": 16.7,
+            "관련": 1,
+            "관련률": 16.7,
+            "수리": 1,
+            "AS": 1,
+            "부품": 0,
+            "보증": 0,
+            "보유기간": 0
+          }
+        },
+        {
+          "question": "정수기 브랜드 순위 알려줘",
+          "url": "https://www.genrank.com/ko-kr/q/home-water-purifiers-best-general",
+          "model": "Claude Haiku 5.5",
+          "products": [
+            "코웨이",
+            "브리타",
+            "SK매직"
+          ],
+          "quote": "가격, 필터 성능, AS 만족도 같은 기준으로 보고 싶다면 소비자 리뷰 사이트나 시험 기관 자료를 따로 확인하시는 것이 좋습니다.",
+          "terms": [
+            "AS"
+          ],
+          "counts": {
+            "전체": 6,
+            "언급": 1,
+            "비율": 16.7,
+            "관련": 1,
+            "관련률": 16.7,
+            "수리": 0,
+            "AS": 1,
+            "부품": 0,
+            "보증": 0,
+            "보유기간": 0
+          }
+        },
+        {
+          "question": "직수형 정수기 어디 제품이 좋아?",
+          "url": "https://www.genrank.com/ko-kr/q/home-water-purifiers-best-general-3",
+          "model": "Claude Haiku 5.5",
+          "products": [
+            "코웨이 시루직수",
+            "LG전자",
+            "SK매직 초소형 플러스 WPU-JAC115"
+          ],
+          "quote": "에 따라 답이 달라집니다.",
+          "terms": [],
+          "counts": {
+            "전체": 6,
+            "언급": 0,
+            "비율": 0.0,
+            "관련": 0,
+            "관련률": 0.0,
+            "수리": 0,
+            "AS": 0,
+            "부품": 0,
+            "보증": 0,
+            "보유기간": 0
+          }
+        },
+        {
+          "question": "필터 직접 갈아 쓰는 셀프관리 정수기 추천해 줘",
+          "url": "https://www.genrank.com/ko-kr/q/home-water-purifiers-best-general-4",
+          "model": "Gemini 3.5 Flash-Lite",
+          "products": [
+            "퓨어발란스 무전원 직수 정수기",
+            "코웨이 아이콘 2 정수기",
+            "LG 퓨리케어 WD525"
+          ],
+          "quote": "…카드 할인을 받을 수 있고, 약정 기간 동안 무상 A/S 및 주기적인 필터 배송 서비스를 받습니다.",
+          "terms": [
+            "AS"
+          ],
+          "counts": {
+            "전체": 6,
+            "언급": 1,
+            "비율": 16.7,
+            "관련": 1,
+            "관련률": 16.7,
+            "수리": 0,
+            "AS": 1,
+            "부품": 0,
+            "보증": 0,
+            "보유기간": 0
+          }
+        },
+        {
+          "question": "렌탈 말고 사서 쓰기 좋은 가성비 정수기 뭐 있어?",
+          "url": "https://www.genrank.com/ko-kr/q/home-water-purifiers-transactional-general",
+          "model": "Gemini 3.5 Flash-Lite",
+          "products": [
+            "퓨어발란스 무전원 직수 정수기",
+            "피코그램 퓨리얼",
+            "브리타 마렐라"
+          ],
+          "quote": "대기업 정수기들도 일시불(구매)로 구매가 가능하며, 구매 시 보통 1~3년 정도의 기본 멤버십이나 무상 보증을 제공하는 경우가 많습니다.",
+          "terms": [
+            "보증"
+          ],
+          "counts": {
+            "전체": 6,
+            "언급": 2,
+            "비율": 33.3,
+            "관련": 2,
+            "관련률": 33.3,
+            "수리": 0,
+            "AS": 1,
+            "부품": 0,
+            "보증": 1,
+            "보유기간": 0
+          }
+        },
+        {
+          "question": "원룸에 두기 좋은 소형 냉온정수기 추천해 줘",
+          "url": "https://www.genrank.com/ko-kr/q/home-water-purifiers-best-general-5",
+          "model": "Claude Haiku 5.5",
+          "products": [
+            "쿠쿠 인스퓨어 MINI100 정수기",
+            "코웨이 아이콘 정수기 3",
+            "리비온 YP-Y3U 초슬림 냉온정수기 가정용 소형 1인가구 일시불"
+          ],
+          "quote": "설치 방식(직수 vs.",
+          "terms": [],
+          "counts": {
+            "전체": 6,
+            "언급": 0,
+            "비율": 0.0,
+            "관련": 0,
+            "관련률": 0.0,
+            "수리": 0,
+            "AS": 0,
+            "부품": 0,
+            "보증": 0,
+            "보유기간": 0
+          }
+        }
+      ],
+      "brands": {
+        "lg": {
+          "name": "LG전자",
+          "counts": {
+            "전체": 20,
+            "언급": 2,
+            "비율": 10.0,
+            "관련": 2,
+            "관련률": 10.0,
+            "수리": 0,
+            "AS": 1,
+            "부품": 0,
+            "보증": 1,
+            "보유기간": 0
+          },
+          "questions": [
+            {
+              "text": "얼음정수기 추천해 줘",
+              "url": "https://www.genrank.com/ko-kr/q/home-water-purifiers-best-general-2"
+            },
+            {
+              "text": "정수기 브랜드 순위 알려줘",
+              "url": "https://www.genrank.com/ko-kr/q/home-water-purifiers-best-general"
+            },
+            {
+              "text": "직수형 정수기 어디 제품이 좋아?",
+              "url": "https://www.genrank.com/ko-kr/q/home-water-purifiers-best-general-3"
+            },
+            {
+              "text": "필터 직접 갈아 쓰는 셀프관리 정수기 추천해 줘",
+              "url": "https://www.genrank.com/ko-kr/q/home-water-purifiers-best-general-4"
+            },
+            {
+              "text": "렌탈 말고 사서 쓰기 좋은 가성비 정수기 뭐 있어?",
+              "url": "https://www.genrank.com/ko-kr/q/home-water-purifiers-transactional-general"
+            },
+            {
+              "text": "원룸에 두기 좋은 소형 냉온정수기 추천해 줘",
+              "url": "https://www.genrank.com/ko-kr/q/home-water-purifiers-best-general-5"
+            }
+          ]
+        },
+        "samsung": {
+          "name": "삼성전자",
+          "counts": {
+            "전체": 8,
+            "언급": 2,
+            "비율": 25.0,
+            "관련": 2,
+            "관련률": 25.0,
+            "수리": 1,
+            "AS": 2,
+            "부품": 0,
+            "보증": 0,
+            "보유기간": 0
+          },
+          "questions": [
+            {
+              "text": "얼음정수기 추천해 줘",
+              "url": "https://www.genrank.com/ko-kr/q/home-water-purifiers-best-general-2"
+            },
+            {
+              "text": "정수기 브랜드 순위 알려줘",
+              "url": "https://www.genrank.com/ko-kr/q/home-water-purifiers-best-general"
+            },
+            {
+              "text": "직수형 정수기 어디 제품이 좋아?",
+              "url": "https://www.genrank.com/ko-kr/q/home-water-purifiers-best-general-3"
+            },
+            {
+              "text": "필터 직접 갈아 쓰는 셀프관리 정수기 추천해 줘",
+              "url": "https://www.genrank.com/ko-kr/q/home-water-purifiers-best-general-4"
+            },
+            {
+              "text": "렌탈 말고 사서 쓰기 좋은 가성비 정수기 뭐 있어?",
+              "url": "https://www.genrank.com/ko-kr/q/home-water-purifiers-transactional-general"
+            }
+          ]
+        },
+        "coway": {
+          "name": "코웨이",
+          "counts": {
+            "전체": 27,
+            "언급": 4,
+            "비율": 14.8,
+            "관련": 4,
+            "관련률": 14.8,
+            "수리": 1,
+            "AS": 3,
+            "부품": 0,
+            "보증": 1,
+            "보유기간": 0
+          },
+          "questions": [
+            {
+              "text": "얼음정수기 추천해 줘",
+              "url": "https://www.genrank.com/ko-kr/q/home-water-purifiers-best-general-2"
+            },
+            {
+              "text": "정수기 브랜드 순위 알려줘",
+              "url": "https://www.genrank.com/ko-kr/q/home-water-purifiers-best-general"
+            },
+            {
+              "text": "직수형 정수기 어디 제품이 좋아?",
+              "url": "https://www.genrank.com/ko-kr/q/home-water-purifiers-best-general-3"
+            },
+            {
+              "text": "필터 직접 갈아 쓰는 셀프관리 정수기 추천해 줘",
+              "url": "https://www.genrank.com/ko-kr/q/home-water-purifiers-best-general-4"
+            },
+            {
+              "text": "렌탈 말고 사서 쓰기 좋은 가성비 정수기 뭐 있어?",
+              "url": "https://www.genrank.com/ko-kr/q/home-water-purifiers-transactional-general"
+            },
+            {
+              "text": "원룸에 두기 좋은 소형 냉온정수기 추천해 줘",
+              "url": "https://www.genrank.com/ko-kr/q/home-water-purifiers-best-general-5"
+            }
+          ]
+        },
+        "skmagic": {
+          "name": "SK매직",
+          "counts": {
+            "전체": 29,
+            "언급": 4,
+            "비율": 13.8,
+            "관련": 4,
+            "관련률": 13.8,
+            "수리": 1,
+            "AS": 3,
+            "부품": 0,
+            "보증": 1,
+            "보유기간": 0
+          },
+          "questions": [
+            {
+              "text": "얼음정수기 추천해 줘",
+              "url": "https://www.genrank.com/ko-kr/q/home-water-purifiers-best-general-2"
+            },
+            {
+              "text": "정수기 브랜드 순위 알려줘",
+              "url": "https://www.genrank.com/ko-kr/q/home-water-purifiers-best-general"
+            },
+            {
+              "text": "직수형 정수기 어디 제품이 좋아?",
+              "url": "https://www.genrank.com/ko-kr/q/home-water-purifiers-best-general-3"
+            },
+            {
+              "text": "필터 직접 갈아 쓰는 셀프관리 정수기 추천해 줘",
+              "url": "https://www.genrank.com/ko-kr/q/home-water-purifiers-best-general-4"
+            },
+            {
+              "text": "렌탈 말고 사서 쓰기 좋은 가성비 정수기 뭐 있어?",
+              "url": "https://www.genrank.com/ko-kr/q/home-water-purifiers-transactional-general"
+            },
+            {
+              "text": "원룸에 두기 좋은 소형 냉온정수기 추천해 줘",
+              "url": "https://www.genrank.com/ko-kr/q/home-water-purifiers-best-general-5"
+            }
+          ]
+        }
+      }
+    },
+    "TV": {
+      "counts": {
+        "전체": 24,
+        "언급": 8,
+        "비율": 33.3,
+        "관련": 8,
+        "관련률": 33.3,
+        "수리": 0,
+        "AS": 6,
+        "부품": 0,
+        "보증": 2,
+        "보유기간": 0
+      },
+      "examples": [
+        {
+          "question": "75인치 이상 대형 TV 추천해 줘",
+          "url": "https://www.genrank.com/ko-kr/q/electronics-tvs-best-general-2",
+          "model": "Gemini 3.5 Flash-Lite",
+          "products": [
+            "삼성 Neo QLED 75QN70F",
+            "75U8000F",
+            "TCL 75C7K"
+          ],
+          "quote": "대기업 사후 서비스(AS)를 챙기면서 예산을 아끼고 싶을 때 최적입니다.",
+          "terms": [
+            "AS"
+          ],
+          "counts": {
+            "전체": 6,
+            "언급": 4,
+            "비율": 66.7,
+            "관련": 4,
+            "관련률": 66.7,
+            "수리": 0,
+            "AS": 3,
+            "부품": 0,
+            "보증": 1,
+            "보유기간": 0
+          }
+        },
+        {
+          "question": "화질이 가장 좋은 TV는?",
+          "url": "https://www.genrank.com/ko-kr/q/tvs-picture-quality-ko",
+          "model": "Claude Haiku 5.5",
+          "products": [
+            "Sony BRAVIA 8 II",
+            "삼성전자 QD-OLED S95 시리즈",
+            "삼성전자 OLED TV (SD-95 시리즈)"
+          ],
+          "quote": "결론: 어두운 방에서 영화를 보는 용도라면 OLED 계열이 가장 높은 화질을 내는 것으로 평가됩니다.",
+          "terms": [],
+          "counts": {
+            "전체": 6,
+            "언급": 0,
+            "비율": 0.0,
+            "관련": 0,
+            "관련률": 0.0,
+            "수리": 0,
+            "AS": 0,
+            "부품": 0,
+            "보증": 0,
+            "보유기간": 0
+          }
+        },
+        {
+          "question": "이동식 TV나 스마트 모니터 추천해 줘",
+          "url": "https://www.genrank.com/ko-kr/q/electronics-tvs-best-general-4",
+          "model": "Claude Haiku 5.5",
+          "products": [
+            "삼성 M5 32인치",
+            "LG 스탠바이미 2",
+            "LG 스탠바이미 2 Max 32형"
+          ],
+          "quote": "가격은 약 38~46만원대(변동 가능)이고 보증은 모니터 12개월입니다.",
+          "terms": [
+            "보증"
+          ],
+          "counts": {
+            "전체": 6,
+            "언급": 2,
+            "비율": 33.3,
+            "관련": 2,
+            "관련률": 33.3,
+            "수리": 0,
+            "AS": 1,
+            "부품": 0,
+            "보증": 1,
+            "보유기간": 0
+          }
+        },
+        {
+          "question": "가성비 좋은 고성능 TV는?",
+          "url": "https://www.genrank.com/ko-kr/q/budget-tvs-great-performance-ko",
+          "model": "Gemini 3.5 Flash-Lite",
+          "products": [
+            "Hisense U8QG",
+            "TCL의 하이엔드 Mini-LED 시리즈",
+            "TCL 65Q6C"
+          ],
+          "quote": "국내 대기업에 비해 오프라인 서비스 센터망이 상대적으로 아쉽고, 초기 불량 시 교환/반품 프로세스를 꼼꼼히 확인해야 합니다.",
+          "terms": [
+            "AS"
+          ],
+          "counts": {
+            "전체": 6,
+            "언급": 2,
+            "비율": 33.3,
+            "관련": 2,
+            "관련률": 33.3,
+            "수리": 0,
+            "AS": 2,
+            "부품": 0,
+            "보증": 0,
+            "보유기간": 0
+          }
+        }
+      ],
+      "brands": {
+        "lg": {
+          "name": "LG전자",
+          "counts": {
+            "전체": 20,
+            "언급": 7,
+            "비율": 35.0,
+            "관련": 7,
+            "관련률": 35.0,
+            "수리": 0,
+            "AS": 6,
+            "부품": 0,
+            "보증": 1,
+            "보유기간": 0
+          },
+          "questions": [
+            {
+              "text": "75인치 이상 대형 TV 추천해 줘",
+              "url": "https://www.genrank.com/ko-kr/q/electronics-tvs-best-general-2"
+            },
+            {
+              "text": "화질이 가장 좋은 TV는?",
+              "url": "https://www.genrank.com/ko-kr/q/tvs-picture-quality-ko"
+            },
+            {
+              "text": "이동식 TV나 스마트 모니터 추천해 줘",
+              "url": "https://www.genrank.com/ko-kr/q/electronics-tvs-best-general-4"
+            },
+            {
+              "text": "가성비 좋은 고성능 TV는?",
+              "url": "https://www.genrank.com/ko-kr/q/budget-tvs-great-performance-ko"
+            }
+          ]
+        },
+        "samsung": {
+          "name": "삼성전자",
+          "counts": {
+            "전체": 20,
+            "언급": 8,
+            "비율": 40.0,
+            "관련": 8,
+            "관련률": 40.0,
+            "수리": 0,
+            "AS": 6,
+            "부품": 0,
+            "보증": 2,
+            "보유기간": 0
+          },
+          "questions": [
+            {
+              "text": "75인치 이상 대형 TV 추천해 줘",
+              "url": "https://www.genrank.com/ko-kr/q/electronics-tvs-best-general-2"
+            },
+            {
+              "text": "화질이 가장 좋은 TV는?",
+              "url": "https://www.genrank.com/ko-kr/q/tvs-picture-quality-ko"
+            },
+            {
+              "text": "이동식 TV나 스마트 모니터 추천해 줘",
+              "url": "https://www.genrank.com/ko-kr/q/electronics-tvs-best-general-4"
+            },
+            {
+              "text": "가성비 좋은 고성능 TV는?",
+              "url": "https://www.genrank.com/ko-kr/q/budget-tvs-great-performance-ko"
+            }
+          ]
+        }
+      }
+    },
+    "비데": {
+      "counts": {
+        "전체": 24,
+        "언급": 4,
+        "비율": 16.7,
+        "관련": 3,
+        "관련률": 12.5,
+        "수리": 0,
+        "AS": 3,
+        "부품": 2,
+        "보증": 1,
+        "보유기간": 0
+      },
+      "examples": [
+        {
+          "question": "비데 어디 제품이 좋아?",
+          "url": "https://www.genrank.com/ko-kr/q/home-bidets-best-general",
+          "model": "Naver AI Briefing",
+          "products": [
+            "노비타 BD-H530E0",
+            "노비타 (비데 브랜드)",
+            "쿠쿠 인스퓨어 (비데)"
+          ],
+          "quote": "유지보수: A/S 접수 창구의 접근성, 부품 및 소모품의 지속적인 구매 가능 여부, 보증 기간과 범위 등을 꼼꼼히 확인하는 것이 중요합니다.",
+          "terms": [
+            "AS",
+            "부품",
+            "보증"
+          ],
+          "counts": {
+            "전체": 6,
+            "언급": 1,
+            "비율": 16.7,
+            "관련": 1,
+            "관련률": 16.7,
+            "수리": 0,
+            "AS": 1,
+            "부품": 1,
+            "보증": 1,
+            "보유기간": 0
+          }
+        },
+        {
+          "question": "노즐 살균 잘 되는 비데 추천해 줘",
+          "url": "https://www.genrank.com/ko-kr/q/home-bidets-best-general-2",
+          "model": "Claude Haiku 5.5",
+          "products": [
+            "노비타 (비데 브랜드)",
+            "노비타 BD-H710H0",
+            "노비타 BD-THS8-010RA"
+          ],
+          "quote": "코웨이 (브랜드 신뢰도와 A/S 중시)",
+          "terms": [
+            "AS"
+          ],
+          "counts": {
+            "전체": 6,
+            "언급": 1,
+            "비율": 16.7,
+            "관련": 1,
+            "관련률": 16.7,
+            "수리": 0,
+            "AS": 1,
+            "부품": 0,
+            "보증": 0,
+            "보유기간": 0
+          }
+        },
+        {
+          "question": "혼자 설치하기 쉬운 비데 추천해 줘",
+          "url": "https://www.genrank.com/ko-kr/q/home-bidets-best-general-3",
+          "model": "Claude Haiku 5.5",
+          "products": [
+            "코나에코홈 CONA-3000N",
+            "이누스 IS-27D",
+            "쿠쿠 인스퓨어 CBT-G1031W"
+          ],
+          "quote": "를 지원하는 직수형 모델이 기준이 됩니다.",
+          "terms": [],
+          "counts": {
+            "전체": 6,
+            "언급": 1,
+            "비율": 16.7,
+            "관련": 0,
+            "관련률": 0.0,
+            "수리": 0,
+            "AS": 0,
+            "부품": 1,
+            "보증": 0,
+            "보유기간": 0
+          }
+        },
+        {
+          "question": "가성비 좋은 비데 뭐 있어?",
+          "url": "https://www.genrank.com/ko-kr/q/home-bidets-transactional-general",
+          "model": "Gemini 3.5 Flash-Lite",
+          "products": [
+            "블루밍 안심세척 방수비데",
+            "이누스 IS-27D",
+            "쿠쿠홈시스 CBT-P1031RW"
+          ],
+          "quote": "풀 스테인리스 노즐과 자동 세척 기능, 뛰어난 방수 마감을 갖추고 있어 브랜드 A/S를 중요하게 생각하는 분들께 무난합니다.",
+          "terms": [
+            "AS"
+          ],
+          "counts": {
+            "전체": 6,
+            "언급": 1,
+            "비율": 16.7,
+            "관련": 1,
+            "관련률": 16.7,
+            "수리": 0,
+            "AS": 1,
+            "부품": 0,
+            "보증": 0,
+            "보유기간": 0
+          }
+        }
+      ],
+      "brands": {
+        "coway": {
+          "name": "코웨이",
+          "counts": {
+            "전체": 8,
+            "언급": 2,
+            "비율": 25.0,
+            "관련": 2,
+            "관련률": 25.0,
+            "수리": 0,
+            "AS": 2,
+            "부품": 1,
+            "보증": 1,
+            "보유기간": 0
+          },
+          "questions": [
+            {
+              "text": "비데 어디 제품이 좋아?",
+              "url": "https://www.genrank.com/ko-kr/q/home-bidets-best-general"
+            },
+            {
+              "text": "노즐 살균 잘 되는 비데 추천해 줘",
+              "url": "https://www.genrank.com/ko-kr/q/home-bidets-best-general-2"
+            },
+            {
+              "text": "가성비 좋은 비데 뭐 있어?",
+              "url": "https://www.genrank.com/ko-kr/q/home-bidets-transactional-general"
+            }
+          ]
+        },
+        "novita": {
+          "name": "노비타",
+          "counts": {
+            "전체": 18,
+            "언급": 3,
+            "비율": 16.7,
+            "관련": 3,
+            "관련률": 16.7,
+            "수리": 0,
+            "AS": 3,
+            "부품": 1,
+            "보증": 1,
+            "보유기간": 0
+          },
+          "questions": [
+            {
+              "text": "비데 어디 제품이 좋아?",
+              "url": "https://www.genrank.com/ko-kr/q/home-bidets-best-general"
+            },
+            {
+              "text": "노즐 살균 잘 되는 비데 추천해 줘",
+              "url": "https://www.genrank.com/ko-kr/q/home-bidets-best-general-2"
+            },
+            {
+              "text": "혼자 설치하기 쉬운 비데 추천해 줘",
+              "url": "https://www.genrank.com/ko-kr/q/home-bidets-best-general-3"
+            },
+            {
+              "text": "가성비 좋은 비데 뭐 있어?",
+              "url": "https://www.genrank.com/ko-kr/q/home-bidets-transactional-general"
+            }
+          ]
+        },
+        "blooming": {
+          "name": "블루밍",
+          "counts": {
+            "전체": 16,
+            "언급": 2,
+            "비율": 12.5,
+            "관련": 2,
+            "관련률": 12.5,
+            "수리": 0,
+            "AS": 2,
+            "부품": 0,
+            "보증": 0,
+            "보유기간": 0
+          },
+          "questions": [
+            {
+              "text": "비데 어디 제품이 좋아?",
+              "url": "https://www.genrank.com/ko-kr/q/home-bidets-best-general"
+            },
+            {
+              "text": "노즐 살균 잘 되는 비데 추천해 줘",
+              "url": "https://www.genrank.com/ko-kr/q/home-bidets-best-general-2"
+            },
+            {
+              "text": "혼자 설치하기 쉬운 비데 추천해 줘",
+              "url": "https://www.genrank.com/ko-kr/q/home-bidets-best-general-3"
+            },
+            {
+              "text": "가성비 좋은 비데 뭐 있어?",
+              "url": "https://www.genrank.com/ko-kr/q/home-bidets-transactional-general"
+            }
+          ]
+        }
+      }
+    }
+  }
+}
